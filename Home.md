@@ -1,2 +1,1 @@
-
-![Ciberseguridad dinal](https://github.com/olgacal/prueba/assets/138256205/74c7d78a-a375-44fc-8afa-d0ec39d18937)
+![Ciberseguridad final](https://github.com/olgacal/prueba/assets/138256205/9ad1cdcb-6127-4b1f-afe9-fae5a8fb8d27)
