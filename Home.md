@@ -1,1 +1,1 @@
-https://latam.kaspersky.com/content/es-mx/images/repository/isc/2020/cyber-security-article.jpg)
+https://latam.kaspersky.com/content/es-mx/images/repository/isc/2020/cyber-security-article.jpg
